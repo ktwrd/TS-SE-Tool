@@ -1,11 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 15
-VisualStudioVersion = 15.0.28010.2048
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11819.183 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TSSE.Tool", "TSSE.Tool\TSSE.Tool.csproj", "{95EBA823-26BF-4A49-A674-E294B403BC99}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TSSE.Tool.Updater", "TSSE.Tool.Updater\TSSE.Tool.Updater.csproj", "{A1CB3D84-3A41-41B4-BF2C-8E6EF25D5707}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TSSE.ToolCore", "TSSE.ToolCore\TSSE.ToolCore.csproj", "{06817C6B-8902-FC20-AF5D-95E45C9FE382}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -21,6 +23,10 @@ Global
 		{A1CB3D84-3A41-41B4-BF2C-8E6EF25D5707}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A1CB3D84-3A41-41B4-BF2C-8E6EF25D5707}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A1CB3D84-3A41-41B4-BF2C-8E6EF25D5707}.Release|Any CPU.Build.0 = Release|Any CPU
+		{06817C6B-8902-FC20-AF5D-95E45C9FE382}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06817C6B-8902-FC20-AF5D-95E45C9FE382}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06817C6B-8902-FC20-AF5D-95E45C9FE382}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06817C6B-8902-FC20-AF5D-95E45C9FE382}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
