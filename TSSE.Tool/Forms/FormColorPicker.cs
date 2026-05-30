@@ -42,13 +42,13 @@ namespace OpenPainter.ColorPicker
         private AdobeColors.CMYK _cmyk;
         private TableLayoutPanel tableLayoutPanel2;
         private Button buttonApply;
-        TS_SE_Tool.FormMain MainForm = Application.OpenForms.OfType<TS_SE_Tool.FormMain>().Single();
+        TSSE.Tool.FormMain MainForm = Application.OpenForms.OfType<TSSE.Tool.FormMain>().Single();
 
         public FormColorPicker(Color starting_color)
 		{
 			InitializeComponent();
 
-            this.Icon = TS_SE_Tool.Properties.Resources.MainIco;
+            this.Icon = TSSE.Tool.Properties.Resources.MainIco;
 
             this.SuspendLayout();
 

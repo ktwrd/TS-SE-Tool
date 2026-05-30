@@ -9,6 +9,16 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TSSE.Tool.Updater", "TSSE.T
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TSSE.ToolCore", "TSSE.ToolCore\TSSE.ToolCore.csproj", "{06817C6B-8902-FC20-AF5D-95E45C9FE382}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TSSE.Data", "TSSE.Data\TSSE.Data.csproj", "{8FBD3023-DE2F-44FD-A46E-807AB25FB371}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Legacy", "Legacy", "{FCF0876B-3E95-4ECC-B397-875CE8FE9CAB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{FA0B18DD-B725-4752-937C-6348B1CA9CE6}"
+	ProjectSection(SolutionItems) = preProject
+		LICENSE = LICENSE
+		README.md = README.md
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,9 +37,17 @@ Global
 		{06817C6B-8902-FC20-AF5D-95E45C9FE382}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{06817C6B-8902-FC20-AF5D-95E45C9FE382}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{06817C6B-8902-FC20-AF5D-95E45C9FE382}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8FBD3023-DE2F-44FD-A46E-807AB25FB371}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FBD3023-DE2F-44FD-A46E-807AB25FB371}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FBD3023-DE2F-44FD-A46E-807AB25FB371}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FBD3023-DE2F-44FD-A46E-807AB25FB371}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{95EBA823-26BF-4A49-A674-E294B403BC99} = {FCF0876B-3E95-4ECC-B397-875CE8FE9CAB}
+		{A1CB3D84-3A41-41B4-BF2C-8E6EF25D5707} = {FCF0876B-3E95-4ECC-B397-875CE8FE9CAB}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {47F2E259-8A76-43EB-ACE3-3C5199698D9B}
