@@ -468,7 +468,7 @@
       <DependentUpon>Settings.settings</DependentUpon>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
-    <None Include="TS SE Tool.licenseheader" />
+    <None Include="TSSE.Tool.licenseheader" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
