@@ -8,7 +8,7 @@ Small tool for editing save files of Euro Truck Simulator 2 and American Truck S
 Windows x64
 
 ### Dependence
-.NET Framework 4.7.2
+.NET Framework 4.8.1
 
 ## You can:
 * add Custom paths for save files.
