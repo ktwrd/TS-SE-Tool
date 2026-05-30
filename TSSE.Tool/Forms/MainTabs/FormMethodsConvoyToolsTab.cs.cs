@@ -17,9 +17,9 @@ using System;
 using System.Collections.Generic;
 using System.Windows.Forms;
 
-using TS_SE_Tool.Save.DataFormat;
+using TSSE.Tool.Save.DataFormat;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormMain
     {

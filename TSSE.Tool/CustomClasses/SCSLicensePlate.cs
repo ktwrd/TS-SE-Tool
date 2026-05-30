@@ -24,7 +24,7 @@ using System.Globalization;
 using System.IO;
 using System.Windows.Forms;
 
-namespace TS_SE_Tool.SCS
+namespace TSSE.Tool.SCS
 {
     class SCSLicensePlate
     {

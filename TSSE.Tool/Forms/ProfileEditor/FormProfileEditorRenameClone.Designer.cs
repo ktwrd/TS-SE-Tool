@@ -13,7 +13,7 @@
    See the License for the specific language governing permissions and
    limitations under the License.
 */
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     partial class FormProfileEditorRenameClone
     {

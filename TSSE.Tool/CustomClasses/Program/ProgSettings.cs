@@ -23,9 +23,9 @@ using System.Reflection;
 using System.Windows.Forms;
 using System.Text;
 using System.Threading.Tasks;
-using TS_SE_Tool.Utilities;
+using TSSE.Tool.Utilities;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     class ProgSettings
     {

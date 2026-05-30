@@ -20,7 +20,7 @@ using System.IO;
 using System.IO.Compression;
 using ICSharpCode.SharpZipLib.GZip;
 
-namespace TS_SE_Tool.Utilities
+namespace TSSE.Tool.Utilities
 {
     public class ZipDataUtilities
     {

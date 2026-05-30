@@ -20,7 +20,7 @@ using System.Text;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 
-namespace TS_SE_Tool.Utilities
+namespace TSSE.Tool.Utilities
 {
     public class TextUtilities
     {

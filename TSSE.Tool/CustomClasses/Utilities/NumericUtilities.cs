@@ -17,7 +17,7 @@ using System;
 using System.Linq;
 using System.Collections.Generic;
 
-namespace TS_SE_Tool.Utilities
+namespace TSSE.Tool.Utilities
 {
     public class NumericUtilities
     {

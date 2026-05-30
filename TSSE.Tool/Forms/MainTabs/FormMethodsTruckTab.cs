@@ -22,13 +22,13 @@ using System.Linq;
 using System.Windows.Forms;
 using System.Globalization;
 
-using TS_SE_Tool.Utilities;
-using TS_SE_Tool.Global;
+using TSSE.Tool.Utilities;
+using TSSE.Tool.Global;
 using System.Threading;
 using S16.Drawing;
-using TS_SE_Tool.Save;
+using TSSE.Tool.Save;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormMain
     {

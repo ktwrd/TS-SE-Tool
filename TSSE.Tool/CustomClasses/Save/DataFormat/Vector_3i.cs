@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace TS_SE_Tool.Save.DataFormat
+namespace TSSE.Tool.Save.DataFormat
 {
     class Vector_3i
     {

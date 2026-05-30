@@ -24,7 +24,7 @@ using System.Globalization;
 using System.IO;
 using System.Threading;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public class PlainTXTResourceManager : ResourceManager
     {

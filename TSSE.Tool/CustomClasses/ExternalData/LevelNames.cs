@@ -16,7 +16,7 @@
 using System;
 using System.Drawing;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public class LevelNames
     {

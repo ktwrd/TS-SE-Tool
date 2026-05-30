@@ -30,10 +30,10 @@ using System.Text.RegularExpressions;
 
 using ErikEJ.SqlCe;
 
-using TS_SE_Tool.Utilities;
-using TS_SE_Tool.Save.Items;
+using TSSE.Tool.Utilities;
+using TSSE.Tool.Save.Items;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormMain : Form
     {

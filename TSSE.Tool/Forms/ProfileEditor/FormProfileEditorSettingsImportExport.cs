@@ -25,7 +25,7 @@ using System.Windows.Forms;
 using System.IO;
 using System.IO.Compression;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormProfileEditorSettingsImportExport : Form
     {

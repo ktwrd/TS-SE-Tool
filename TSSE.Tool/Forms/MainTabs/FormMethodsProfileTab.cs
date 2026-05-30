@@ -17,9 +17,9 @@ using System;
 using System.Drawing;
 using System.Windows.Forms;
 using System.Collections.Generic;
-using TS_SE_Tool.Utilities;
+using TSSE.Tool.Utilities;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormMain
     {

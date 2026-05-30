@@ -23,12 +23,12 @@ using System.Windows.Forms;
 using System.Globalization;
 using System.Text.RegularExpressions;
 
-using TS_SE_Tool.Global;
-using TS_SE_Tool.Utilities;
+using TSSE.Tool.Global;
+using TSSE.Tool.Utilities;
 using System.Threading;
-using TS_SE_Tool.Save;
+using TSSE.Tool.Save;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormMain
     {

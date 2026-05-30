@@ -17,7 +17,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     class Cargo : IEquatable<Cargo>, ICloneable
     {

@@ -27,7 +27,7 @@ using System.Reflection;
 using System.Diagnostics;
 using System.Timers;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public enum SMStatus : byte
     {

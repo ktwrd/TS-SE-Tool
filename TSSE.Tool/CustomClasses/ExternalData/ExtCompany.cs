@@ -15,7 +15,7 @@
 */
 using System.Collections.Generic;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     class ExtCompany
     {

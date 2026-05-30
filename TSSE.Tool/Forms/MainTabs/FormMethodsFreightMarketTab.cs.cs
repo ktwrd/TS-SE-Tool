@@ -24,7 +24,7 @@ using System.Linq;
 using System.Windows.Forms;
 using System.Threading;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormMain
     {

@@ -25,7 +25,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
 
-namespace TS_SE_Tool.Utilities
+namespace TSSE.Tool.Utilities
 {
     internal class Graphics_TSSET
     {

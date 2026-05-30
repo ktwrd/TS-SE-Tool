@@ -21,7 +21,7 @@ using System.Threading.Tasks;
 using System.Threading;
 using System.Windows.Forms;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public class Garages
     {

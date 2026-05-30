@@ -15,7 +15,7 @@
 */
 using System.Reflection;
 
-namespace TS_SE_Tool.Utilities
+namespace TSSE.Tool.Utilities
 {
     internal class AssemblyData
     {

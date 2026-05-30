@@ -26,7 +26,7 @@ using System.IO;
 using System.Globalization;
 using System.Threading;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormSettings : Form
     {

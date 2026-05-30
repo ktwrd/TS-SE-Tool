@@ -31,10 +31,10 @@ using System.IO;
 using System.Threading;
 using System.Net.Mime;
 using System.Security.Cryptography;
-using TS_SE_Tool.Utilities;
+using TSSE.Tool.Utilities;
 using System.Security.Policy;
 
-namespace TS_SE_Tool.Utilities
+namespace TSSE.Tool.Utilities
 {
     public class Web_Utilities
     {

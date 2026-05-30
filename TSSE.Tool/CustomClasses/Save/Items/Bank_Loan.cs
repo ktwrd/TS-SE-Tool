@@ -4,11 +4,11 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-using TS_SE_Tool.Utilities;
-using TS_SE_Tool.Save.DataFormat;
-using TS_SE_Tool.CustomClasses.Global;
+using TSSE.Tool.Utilities;
+using TSSE.Tool.Save.DataFormat;
+using TSSE.Tool.CustomClasses.Global;
 
-namespace TS_SE_Tool.Save.Items
+namespace TSSE.Tool.Save.Items
 {
     class Bank_Loan : SiiNBlockCore
     {

@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using TS_SE_Tool.Utilities;
+using TSSE.Tool.Utilities;
 
-namespace TS_SE_Tool.Save.Items
+namespace TSSE.Tool.Save.Items
 {
     class Police_offence_log_Entry : SiiNBlockCore
     {

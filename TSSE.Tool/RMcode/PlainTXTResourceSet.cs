@@ -22,7 +22,7 @@ using System.Threading.Tasks;
 using System.Globalization;
 using System.Resources;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     class PlainTXTResourceSet : ResourceSet
     {

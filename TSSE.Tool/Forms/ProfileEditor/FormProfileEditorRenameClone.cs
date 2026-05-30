@@ -26,7 +26,7 @@ using System.IO;
 using System.IO.Compression;
 using System.Threading;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormProfileEditorRenameClone : Form
     {

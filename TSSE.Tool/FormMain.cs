@@ -30,10 +30,10 @@ using System.Globalization;
 using System.Deployment.Application;
 using System.Threading;
 
-using TS_SE_Tool.Utilities;
+using TSSE.Tool.Utilities;
 using JR.Utils.GUI.Forms;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormMain : Form
     {

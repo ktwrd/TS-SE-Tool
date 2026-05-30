@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Threading;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormLicensePlateEdit : Form
     {

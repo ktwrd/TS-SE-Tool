@@ -19,7 +19,7 @@ using System.Drawing;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     class ScsFontLetter
     {

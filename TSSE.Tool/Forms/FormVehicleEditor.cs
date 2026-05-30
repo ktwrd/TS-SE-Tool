@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormVehicleEditor : Form
     {

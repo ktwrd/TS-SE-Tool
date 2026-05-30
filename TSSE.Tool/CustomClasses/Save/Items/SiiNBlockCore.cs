@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace TS_SE_Tool.Save.Items
+namespace TSSE.Tool.Save.Items
 {
     internal class SiiNBlockCore
     {

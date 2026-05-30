@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Drawing;
 
-namespace TS_SE_Tool.Save.DataFormat
+namespace TSSE.Tool.Save.DataFormat
 {
     class SCS_Color
     {

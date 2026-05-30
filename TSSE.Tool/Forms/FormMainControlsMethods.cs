@@ -29,9 +29,9 @@ using System.Windows.Forms;
 using System.Reflection;
 using Microsoft.Win32;
 
-using TS_SE_Tool.Utilities;
+using TSSE.Tool.Utilities;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormMain
     {

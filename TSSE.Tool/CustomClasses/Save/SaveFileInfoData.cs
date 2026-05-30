@@ -21,11 +21,11 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.IO;
 
-using TS_SE_Tool.Utilities;
-using TS_SE_Tool.Save.DataFormat;
-using TS_SE_Tool.Save.Items;
+using TSSE.Tool.Utilities;
+using TSSE.Tool.Save.DataFormat;
+using TSSE.Tool.Save.Items;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     class SaveFileInfoData : SiiNBlockCore
     {

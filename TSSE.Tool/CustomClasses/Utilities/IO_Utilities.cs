@@ -20,7 +20,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.IO;
 
-namespace TS_SE_Tool.Utilities
+namespace TSSE.Tool.Utilities
 {
     class IO_Utilities
     {

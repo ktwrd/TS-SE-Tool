@@ -20,7 +20,7 @@ using System.Drawing;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace TS_SE_Tool.SCS
+namespace TSSE.Tool.SCS
 {
     class SCSFontLetter
     {

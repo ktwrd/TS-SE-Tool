@@ -22,11 +22,11 @@ using System.Globalization;
 using System.Reflection;
 using System.Text;
 
-using TS_SE_Tool.Utilities;
-using TS_SE_Tool.Save.DataFormat;
-using TS_SE_Tool.Save.Items;
+using TSSE.Tool.Utilities;
+using TSSE.Tool.Save.DataFormat;
+using TSSE.Tool.Save.Items;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     class SaveFileProfileData : SiiNBlockCore
     {

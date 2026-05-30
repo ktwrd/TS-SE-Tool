@@ -20,10 +20,10 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Threading;
 using System.Diagnostics;
-using TS_SE_Tool.Utilities;
+using TSSE.Tool.Utilities;
 using System.Configuration;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     static class Program
     {

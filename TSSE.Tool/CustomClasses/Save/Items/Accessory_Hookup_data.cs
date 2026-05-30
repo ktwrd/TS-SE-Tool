@@ -4,10 +4,10 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-using TS_SE_Tool.Utilities;
-using TS_SE_Tool.Save.DataFormat;
+using TSSE.Tool.Utilities;
+using TSSE.Tool.Save.DataFormat;
 
-namespace TS_SE_Tool.Save.Items
+namespace TSSE.Tool.Save.Items
 {
     class Accessory_Hookup_data : SiiNBlockCore
     {

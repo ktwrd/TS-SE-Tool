@@ -18,9 +18,9 @@ using System.Windows.Forms;
 using System.IO;
 using System.Text;
 using System.Runtime.InteropServices;
-using TS_SE_Tool.Utilities;
+using TSSE.Tool.Utilities;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormMain
     {

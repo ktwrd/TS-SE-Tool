@@ -26,7 +26,7 @@ using System.Globalization;
 using System.IO;
 using TGASharpLib;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormConvoyControlPositions : Form
     {

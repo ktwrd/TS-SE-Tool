@@ -18,7 +18,7 @@ using System.Linq;
 using System;
 using System.Windows.Forms;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     class City
     {

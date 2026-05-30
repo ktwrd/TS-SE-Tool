@@ -15,9 +15,9 @@
 */
 using System.IO;
 using System.Collections.Generic;
-using TS_SE_Tool.Utilities;
+using TSSE.Tool.Utilities;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     class CountryDictionary
     {

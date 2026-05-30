@@ -4,10 +4,10 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-using TS_SE_Tool.Save.DataFormat;
-using TS_SE_Tool.Save.Items;
+using TSSE.Tool.Save.DataFormat;
+using TSSE.Tool.Save.Items;
 
-namespace TS_SE_Tool.Save.Items
+namespace TSSE.Tool.Save.Items
 {
     class SiiNunit
     {

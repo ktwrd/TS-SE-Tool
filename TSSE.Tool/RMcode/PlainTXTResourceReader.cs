@@ -23,7 +23,7 @@ using System.Globalization;
 using System.IO;
 using System.Resources;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     class PlainTXTResourceReader : IResourceReader
     {

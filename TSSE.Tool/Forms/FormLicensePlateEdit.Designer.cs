@@ -1,4 +1,4 @@
-﻿namespace TS_SE_Tool
+﻿namespace TSSE.Tool
 {
     partial class FormLicensePlateEdit
     {

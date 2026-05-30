@@ -28,11 +28,11 @@ using System.Drawing.Imaging;
 using System.Reflection;
 using System.Text.RegularExpressions;
 using JR.Utils.GUI.Forms;
-using TS_SE_Tool.Save.DataFormat;
-using TS_SE_Tool.Utilities;
+using TSSE.Tool.Save.DataFormat;
+using TSSE.Tool.Utilities;
 using System.Drawing.Drawing2D;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormShareUserColors : Form
     {

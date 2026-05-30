@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using TS_SE_Tool.Utilities;
+using TSSE.Tool.Utilities;
 
-namespace TS_SE_Tool.Save.DataFormat
+namespace TSSE.Tool.Save.DataFormat
 {
     public struct SCS_Float
     {

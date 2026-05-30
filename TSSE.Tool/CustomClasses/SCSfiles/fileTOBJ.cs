@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.IO;
 
-namespace TS_SE_Tool.SCSfiles
+namespace TSSE.Tool.SCSfiles
 {
     internal class fileTOBJ
     {

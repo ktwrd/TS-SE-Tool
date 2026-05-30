@@ -22,9 +22,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using TS_SE_Tool.Save.Items;
+using TSSE.Tool.Save.Items;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormGaragesSoldContent : Form
     {

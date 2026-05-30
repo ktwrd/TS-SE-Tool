@@ -25,7 +25,7 @@ using System.Windows.Forms;
 using System.IO;
 using System.Threading;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormAddCustomFolder : Form
     {

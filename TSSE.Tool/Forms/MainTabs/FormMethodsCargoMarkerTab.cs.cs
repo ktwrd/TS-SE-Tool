@@ -19,7 +19,7 @@ using System.Data;
 using System.Globalization;
 using System.Linq;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormMain
     {

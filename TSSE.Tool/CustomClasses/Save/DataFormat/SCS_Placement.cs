@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using TS_SE_Tool.Save.DataFormat;
+using TSSE.Tool.Save.DataFormat;
 
-namespace TS_SE_Tool.Save.DataFormat
+namespace TSSE.Tool.Save.DataFormat
 {
     class SCS_Placement
     {

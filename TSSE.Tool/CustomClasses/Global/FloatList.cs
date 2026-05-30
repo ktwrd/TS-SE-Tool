@@ -4,9 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-using TS_SE_Tool.Utilities;
+using TSSE.Tool.Utilities;
 
-namespace TS_SE_Tool.CustomClasses.Global
+namespace TSSE.Tool.CustomClasses.Global
 {
     public class FloatList : List<float>
     {

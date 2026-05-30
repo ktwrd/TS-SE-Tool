@@ -4,9 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-using TS_SE_Tool.Save.DataFormat;
+using TSSE.Tool.Save.DataFormat;
 
-namespace TS_SE_Tool.Global
+namespace TSSE.Tool.Global
 {
     public static partial class EnumerableExt
     {

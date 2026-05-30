@@ -29,9 +29,9 @@ using System.Net;
 using System.Net.Mime;
 using System.Diagnostics;
 using System.Security.Cryptography;
-using TS_SE_Tool.Utilities;
+using TSSE.Tool.Utilities;
 
-namespace TS_SE_Tool
+namespace TSSE.Tool
 {
     public partial class FormCheckUpdates : Form
     {
